@@ -1,0 +1,1 @@
+The text-based-adventure wiki is written by MBCTrader03, with exception to the tutorial and "HELP NEEDED" pages, which were written by Chris himself!
