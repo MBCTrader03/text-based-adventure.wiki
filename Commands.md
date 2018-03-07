@@ -3,3 +3,17 @@
 ### Here is a description of what you do here:
 
 ## explore
+This is how the player navigates to an adjacent room.
+gameplay example:
+`>>>explore`
+`Which way do you want to go? (N/E/S/W)E`
+
+## go
+This is how the player navigates to the MiiRecoverii, MiiBuyy, and MiiDestroyy.
+gameplay example:
+`>>>go`
+`You may chose somewhere to visit`
+`1). 1R`
+`2). 1B`
+`3). 1D`
+`Where would you like to go? (Type 0 for none of these)3`
