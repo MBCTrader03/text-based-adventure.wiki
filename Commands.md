@@ -46,3 +46,15 @@ This tells you your stats.
 * `Your XP: 9`
 * ` `
 * `Your money: $10`
+
+***
+
+## attack
+This is how the player attacks an enemy.
+* `>>>attack`
+* `MBCTrader03 attacks Billy`
+* `Billy took 3 damage`
+* `Billy attacks MBCTrader03`
+* `MBCTrader03 took 3 damage`
+* `MBCTrader03 has 12 hit points remaining`
+* `Billy has 7 hit points remaining`
